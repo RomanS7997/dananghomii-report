@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="vi" data-lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Năm tuần đầu của Danang Homii</title>
+<meta name="description" content="Báo cáo năm tuần đầu của website dananghomii.com: Google, ChatGPT, yêu cầu thuê nhà và lời chúc mừng từ Cloudflare.">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Năm tuần đầu: 15 yêu cầu và gần 100.000 lượt xem">
+<meta property="og:description" content="Báo cáo website dananghomii.com ngày 5/11/2026">
+<meta property="og:type" content="article">
+<style>:root{color-scheme:light} img{max-width:100%} [hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+/* Layout: navy hero band with four key numbers, then one reading column of chapters, each a short explanation plus one picture. Brand palette of the site: ivory, navy, cobalt, champagne. */
+:root{
+  --paper:#fcfaf5; --surface:#ffffff; --ink:#11243f; --muted:#5b6778; --line:#e4e0d9;
+  --cobalt:#24528f; --cobalt-soft:#dde7f3; --gold:#94672c; --gold-soft:#f4ecdd; --good:#2f7d55;
+  --hero:#11243f; --hero-fg:#f7f3ea; --hero-muted:#b9c3d3; --hero-tile:#1a3153; --hero-accent:#e2bf85;
+  --font:'Inter',-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0e1726; --surface:#142035; --ink:#eaeef5; --muted:#9ba7b9; --line:#26334a;
+    --cobalt:#86abe0; --cobalt-soft:#1d3050; --gold:#dcb67c; --gold-soft:#2a2316; --good:#6cc493;
+    --hero:#13213a; --hero-fg:#f3efe6; --hero-muted:#a6b1c4; --hero-tile:#1c2d4b; --hero-accent:#e2bf85;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0e1726; --surface:#142035; --ink:#eaeef5; --muted:#9ba7b9; --line:#26334a;
+  --cobalt:#86abe0; --cobalt-soft:#1d3050; --gold:#dcb67c; --gold-soft:#2a2316; --good:#6cc493;
+  --hero:#13213a; --hero-fg:#f3efe6; --hero-muted:#a6b1c4; --hero-tile:#1c2d4b; --hero-accent:#e2bf85;
+  color-scheme:dark;
+}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.vi{display:none}
+:root[data-lang="vi"] .vi{display:revert}
+:root[data-lang="vi"] .ru{display:none}
+.wrap{max-width:940px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.num,.tile b,td.n{font-variant-numeric:tabular-nums}
+
+/* hero */
+.hero{background:var(--hero);color:var(--hero-fg)}
+.hero .wrap{padding-block:20px 44px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{display:flex;flex-direction:column;line-height:1.2}
+.brand strong{font-weight:700;letter-spacing:.01em;font-size:17px}
+.brand small{color:var(--hero-muted);font-size:13px}
+.langs{display:flex;background:var(--hero-tile);border-radius:999px;padding:4px;gap:4px}
+.langs button{font:inherit;font-size:14px;font-weight:600;border:0;border-radius:999px;padding:7px 14px;background:transparent;color:var(--hero-muted);cursor:pointer}
+.langs button[aria-pressed="true"]{background:var(--hero-fg);color:var(--hero)}
+.langs button:focus-visible{outline:2px solid var(--hero-accent);outline-offset:2px}
+.eyebrow{font-size:12.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--gold)}
+.hero .eyebrow{color:var(--hero-accent);margin-top:40px}
+h1{font-size:clamp(30px,5.2vw,50px);line-height:1.08;font-weight:800;letter-spacing:-.025em;margin:12px 0 16px;text-wrap:balance;max-width:20ch}
+.lead{font-size:clamp(17px,2.2vw,19px);color:var(--hero-muted);max-width:56ch;margin:0}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:32px}
+.tile{background:var(--hero-tile);border-radius:14px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.tile b{font-size:clamp(26px,3.6vw,36px);font-weight:800;letter-spacing:-.02em;color:var(--hero-accent);line-height:1.1}
+.tile span.t{font-weight:600;line-height:1.3}
+.tile small{color:var(--hero-muted);font-size:13.5px;line-height:1.35}
+@media (max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* chapters */
+section.ch{padding-block:52px 8px}
+section.ch + section.ch{border-top:1px solid var(--line);margin-top:44px}
+h2{font-size:clamp(25px,3.6vw,34px);line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:10px 0 14px;text-wrap:balance;max-width:24ch}
+h3{font-size:19px;line-height:1.3;font-weight:700;margin:36px 0 8px;text-wrap:balance}
+p{margin:0 0 14px;max-width:66ch}
+.note{font-size:14.5px;color:var(--muted)}
+.figure{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 18px 12px;margin:22px 0 14px}
+.figure .cap{font-size:14px;font-weight:600;margin:0 0 6px}
+.chart{width:100%;min-height:220px;position:relative}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--font);font-size:12px}
+.ax line{stroke:var(--line)}
+.ax text,.lab{fill:var(--muted)}
+.val{fill:var(--ink);font-weight:700;font-size:13px}
+.bar{fill:var(--cobalt)}
+.bar.part{fill:var(--cobalt);opacity:.42}
+.area{fill:var(--cobalt-soft)}
+.line{fill:none;stroke:var(--cobalt);stroke-width:2.4;stroke-linejoin:round}
+.dot{fill:var(--cobalt);stroke:var(--surface);stroke-width:2.5}
+.dot.gold{fill:var(--gold)}
+.ann{fill:var(--ink);font-weight:700;font-size:13px}
+.ann.gold{fill:var(--gold)}
+.hover-line{stroke:var(--muted);stroke-dasharray:3 3}
+.tip rect{fill:var(--ink)}
+.tip text{fill:var(--paper);font-weight:600}
+
+/* email */
+.mail{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:18px 0 16px;max-width:720px}
+.mail .bar-top{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.mail .shot{overflow-x:auto;background:#ffffff;padding:6px 6px}
+.mail .shot img{display:block;max-width:none;width:660px;height:auto}
+.mail .tr{padding:14px 16px 16px;font-size:17px;font-weight:600;line-height:1.45}
+.mail .tr small{display:block;font-weight:400;font-size:13px;color:var(--muted);margin-top:4px}
+
+/* meters */
+.meters{display:flex;flex-direction:column;gap:14px;margin:4px 0 6px}
+.meter{display:grid;grid-template-columns:118px minmax(0,1fr) 72px;gap:12px;align-items:center}
+.meter .nm{font-weight:600;font-size:15px}
+.meter .track{height:14px;background:var(--cobalt-soft);border-radius:999px;overflow:hidden}
+.meter .fill{height:100%;background:var(--cobalt);border-radius:999px}
+.meter .fill.gold{background:var(--gold)}
+.meter .v{font-weight:700;text-align:right;font-variant-numeric:tabular-nums;font-size:15px}
+@media (max-width:480px){.meter{grid-template-columns:92px minmax(0,1fr) 62px;gap:8px}}
+
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 10px}
+.fact{border-top:3px solid var(--gold);padding-top:10px;min-width:0}
+.fact b{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}
+.fact span{font-size:14.5px;color:var(--muted);line-height:1.4;display:block;margin-top:4px}
+@media (max-width:640px){.facts{grid-template-columns:minmax(0,1fr)}}
+
+/* sources stack */
+.stack{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:10px 0 12px}
+.stack div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px;min-width:0}
+.s1{background:var(--cobalt)} .s2{background:var(--gold)} .s3{background:var(--muted)}
+:root[data-theme="dark"] .stack div{color:#0e1726}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .stack div{color:#0e1726}}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14.5px;margin:0;padding:0;list-style:none}
+.legend li{display:flex;gap:8px;align-items:baseline;min-width:0}
+.legend i{width:11px;height:11px;border-radius:3px;flex:none;display:inline-block;transform:translateY(1px)}
+.legend em{font-style:normal;color:var(--muted)}
+
+.callout{background:var(--gold-soft);border-radius:14px;padding:18px 20px;margin:22px 0 14px}
+.callout p{margin:0;max-width:none}
+.callout strong{color:var(--gold)}
+
+/* index compare */
+.cmp{display:flex;flex-direction:column;gap:12px}
+.cmp .row{display:grid;grid-template-columns:120px minmax(0,1fr) 92px;gap:12px;align-items:center}
+.cmp .when{font-size:14.5px;color:var(--muted)}
+.cmp .track{height:22px;background:var(--cobalt-soft);border-radius:6px;overflow:hidden}
+.cmp .fill{height:100%;background:var(--cobalt)}
+.cmp .fill.old{opacity:.45}
+.cmp .v{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:480px){.cmp .row{grid-template-columns:84px minmax(0,1fr) 78px;gap:8px}}
+
+/* table */
+.tbl{overflow-x:auto;margin:14px 0 8px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+@media (max-width:480px){table{font-size:14px} th{letter-spacing:.03em;font-size:11px} td,th{padding:8px 6px}}
+th{font-size:12.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+th.n,td.n{text-align:right} td.n{white-space:nowrap}
+td small{color:var(--muted)}
+
+/* cards */
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0 6px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 18px 6px;min-width:0}
+.card h3{margin:0 0 8px;font-size:18px}
+.card .big{font-size:30px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1;margin:0 0 6px;color:var(--cobalt)}
+@media (max-width:640px){.pair{grid-template-columns:minmax(0,1fr)}}
+
+.steps{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-direction:column;gap:18px}
+.steps li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px}
+.steps .k{width:36px;height:36px;border-radius:50%;background:var(--gold-soft);color:var(--gold);font-weight:800;display:flex;align-items:center;justify-content:center}
+.steps h3{margin:4px 0 4px;font-size:18px}
+.steps p{margin:0}
+
+footer{margin-top:56px;border-top:1px solid var(--line)}
+footer .wrap{padding-block:22px 40px}
+footer p{font-size:13.5px;color:var(--muted);max-width:80ch}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div class="brand"><strong>Danang Homii</strong><small>dananghomii.com</small></div>
+      <div class="langs" role="group" aria-label="Язык / Ngôn ngữ">
+        <button type="button" id="btn-vi" data-l="vi" aria-pressed="true">Tiếng Việt</button>
+        <button type="button" id="btn-ru" data-l="ru" aria-pressed="false">Русский</button>
+      </div>
+    </div>
+    <div class="eyebrow"><span class="ru">Отчёт о сайте · 5 ноября 2026</span><span class="vi">Báo cáo website · 5/11/2026</span></div>
+    <h1 class="ru">Первые пять недель: 15 заявок и почти 100&nbsp;000 просмотров</h1>
+    <h1 class="vi">Năm tuần đầu: 15 yêu cầu và gần 100.000 lượt xem</h1>
+    <p class="lead ru">Сайт dananghomii.com работает с 1 октября. Здесь простыми словами: кто нас находит, сколько людей пришло и что будет дальше.</p>
+    <p class="lead vi">Website dananghomii.com hoạt động từ ngày 1/10. Báo cáo này giải thích đơn giản: ai tìm thấy chúng ta, bao nhiêu khách đã đến và sắp tới sẽ thế nào.</p>
+    <div class="tiles">
+      <div class="tile"><b>15</b><span class="t"><span class="ru">заявок с сайта</span><span class="vi">yêu cầu từ website</span></span><small><span class="ru">10 в октябре и 5 за первые дни ноября</span><span class="vi">10 trong tháng 10 và 5 trong mấy ngày đầu tháng 11</span></small></div>
+      <div class="tile"><b><span class="ru">99&nbsp;000</span><span class="vi">99.000</span></b><span class="t"><span class="ru">просмотров страниц</span><span class="vi">lượt xem trang</span></span><small><span class="ru">по счёту Cloudflare</span><span class="vi">theo số liệu Cloudflare</span></small></div>
+      <div class="tile"><b><span class="ru">369 из 373</span><span class="vi">369/373</span></b><span class="t"><span class="ru">страниц сайта есть в Google</span><span class="vi">trang đã có trên Google</span></span><small><span class="ru">на трёх языках</span><span class="vi">bằng ba ngôn ngữ</span></small></div>
+      <div class="tile"><b><span class="ru">27 из 59</span><span class="vi">27/59</span></b><span class="t"><span class="ru">ответов ChatGPT со ссылкой на нас</span><span class="vi">câu trả lời của ChatGPT có link đến chúng ta</span></span><small><span class="ru">на вопросы об аренде в Дананге</span><span class="vi">cho câu hỏi về thuê nhà ở Đà Nẵng</span></small></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="ch" id="cloudflare">
+  <div class="eyebrow"><span class="ru">Поздравление</span><span class="vi">Lời chúc mừng</span></div>
+  <h2 class="ru">Cloudflare: «сайт быстро растёт»</h2>
+  <h2 class="vi">Cloudflare: «website đang tăng trưởng nhanh»</h2>
+  <p class="ru">Cloudflare это сервис, через который сайт быстро открывается в любой стране. Им пользуются миллионы сайтов по всему миру. Он сам прислал нам письмо:</p>
+  <p class="vi">Cloudflare là dịch vụ giúp website mở nhanh ở mọi quốc gia, hàng triệu website trên thế giới đang dùng. Chính Cloudflare đã gửi thư cho chúng ta:</p>
+  <div class="mail">
+    <div class="bar-top"><span class="ru">Письмо в почте владельца</span><span class="vi">Thư trong hộp thư của chủ website</span><span>Cloudflare</span></div>
+    <div class="shot"><img src="data:image/png;base64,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" width="660" height="34" alt="Cloudflare: Congrats on passing 10,000 Pageviews - dananghomii.com is growing rapidly!"></div>
+    <div class="tr">
+      <span class="ru">«Поздравляем: больше 10&nbsp;000 просмотров. dananghomii.com быстро растёт!»<small>Перевод темы письма</small></span>
+      <span class="vi">«Chúc mừng website đã vượt 10.000 lượt xem. dananghomii.com đang tăng trưởng nhanh!»<small>Dịch tiêu đề thư</small></span>
+    </div>
+  </div>
+  <p class="ru">По его статистике первые 10&nbsp;000 просмотров набрались за четыре дня после запуска. Сейчас их около 99&nbsp;000, и каждый день прибавляется 2–3 тысячи.</p>
+  <p class="vi">Theo thống kê của Cloudflare, 10.000 lượt xem đầu tiên đạt được chỉ trong bốn ngày sau khi mở. Bây giờ đã khoảng 99.000 lượt, mỗi ngày thêm 2–3 nghìn.</p>
+  <div class="figure">
+    <p class="cap"><span class="ru">Просмотры страниц с первого дня, нарастающим итогом</span><span class="vi">Lượt xem trang từ ngày đầu, cộng dồn</span></p>
+    <div class="chart" id="chart-cf" role="img" aria-label="Pageviews: 10 000 on 4 Oct, 99 247 on 5 Nov"></div>
+  </div>
+  <p class="note ru">Просмотр это одно открытие страницы. Cloudflare считает всех: людей, роботов Google и Bing, которые вносят страницы в поиск, и ChatGPT, который читает сайт, чтобы отвечать людям. Сколько среди них живых людей, видно ниже, по переходам и заявкам.</p>
+  <p class="note vi">Một lượt xem là một lần mở trang. Cloudflare đếm tất cả: khách hàng, robot của Google và Bing (đưa trang vào kết quả tìm kiếm) và ChatGPT (đọc website để trả lời người dùng). Bao nhiêu trong số đó là người thật thì xem bên dưới, qua lượt truy cập và yêu cầu.</p>
+</section>
+
+<section class="ch" id="google">
+  <div class="eyebrow">Google</div>
+  <h2 class="ru">Google показывает нас почти в 4 раза чаще, чем месяц назад</h2>
+  <h2 class="vi">Google hiển thị chúng ta nhiều gần gấp 4 lần so với một tháng trước</h2>
+  <p class="ru">Показ: Google поставил наш сайт в результаты поиска, и человек увидел ссылку. Клик: человек по ней перешёл. За последнюю неделю 857 показов и 31 клик, в первую было 226 и 13.</p>
+  <p class="vi">Lượt hiển thị: Google đưa website của chúng ta vào kết quả tìm kiếm và người dùng nhìn thấy link. Lượt nhấp: người dùng bấm vào link. Tuần gần nhất có 857 lượt hiển thị và 31 lượt nhấp, tuần đầu tiên là 226 và 13.</p>
+  <div class="figure">
+    <p class="cap"><span class="ru">Показы в Google по неделям, под столбцом клики</span><span class="vi">Lượt hiển thị trên Google theo tuần, dưới cột là lượt nhấp</span></p>
+    <div class="chart" id="chart-google" role="img" aria-label="Google impressions per week: 226, 583, 743, 857"></div>
+  </div>
+
+  <h3 class="ru">Почти весь сайт уже в Google</h3>
+  <h3 class="vi">Gần như toàn bộ website đã có trên Google</h3>
+  <p class="ru">Чтобы страница появилась в поиске, Google должен её прочитать и внести в свою базу. На это уходят недели.</p>
+  <p class="vi">Muốn xuất hiện khi tìm kiếm, trang phải được Google đọc và lưu vào hệ thống. Việc này mất vài tuần.</p>
+  <div class="figure">
+    <div class="cmp">
+      <div class="row"><span class="when"><span class="ru">4 октября</span><span class="vi">4/10</span></span><div class="track"><div class="fill old" style="width:71.4%"></div></div><span class="v"><span class="ru">210 из 294</span><span class="vi">210/294</span></span></div>
+      <div class="row"><span class="when"><span class="ru">5 ноября</span><span class="vi">5/11</span></span><div class="track"><div class="fill" style="width:98.9%"></div></div><span class="v"><span class="ru">369 из 373</span><span class="vi">369/373</span></span></div>
+    </div>
+    <p class="note" style="margin:12px 0 4px"><span class="ru">Страниц в Google из всех страниц сайта</span><span class="vi">Số trang có trên Google / tổng số trang của website</span></p>
+  </div>
+
+  <h3 class="ru">По названиям домов мы уже на первой странице</h3>
+  <h3 class="vi">Đã lên trang đầu với tên các tòa nhà</h3>
+  <p class="ru">По запросу «the monarchy da nang» мы на 7-м месте в Google, по «hiyori garden tower rent» на 6-м. Первая страница это первые 10 мест.</p>
+  <p class="vi">Với từ khóa «the monarchy da nang» chúng ta đứng thứ 7 trên Google, với «hiyori garden tower rent» thứ 6. Trang đầu là 10 vị trí đầu tiên.</p>
+  <p class="cap" style="font-weight:600;margin:22px 0 0"><span class="ru">Страницы, которые Google показывает чаще всего, за 4 недели</span><span class="vi">Những trang Google hiển thị nhiều nhất trong 4 tuần</span></p>
+  <div class="tbl">
+    <table>
+      <thead><tr><th><span class="ru">Страница</span><span class="vi">Trang</span></th><th class="n"><span class="ru">Показы</span><span class="vi">Hiển thị</span></th><th class="n"><span class="ru">Клики</span><span class="vi">Nhấp</span></th><th class="n"><span class="ru">Среднее место</span><span class="vi">Vị trí TB</span></th></tr></thead>
+      <tbody>
+        <tr><td><span class="ru">Гайд «Лучшие районы Дананга»</span><span class="vi">Cẩm nang «Khu vực tốt nhất để sống ở Đà Nẵng»</span> <small><span class="ru">англ.</span><span class="vi">tiếng Anh</span></small></td><td class="n">232</td><td class="n">0</td><td class="n">9</td></tr>
+        <tr><td><span class="ru">Дом Sunhome</span><span class="vi">Tòa Sunhome</span> <small><span class="ru">вьетн.</span><span class="vi">tiếng Việt</span></small></td><td class="n">148</td><td class="n">5</td><td class="n">11</td></tr>
+        <tr><td><span class="ru">Дом Vũ Mộng Nguyên</span><span class="vi">Tòa Vũ Mộng Nguyên</span> <small><span class="ru">вьетн.</span><span class="vi">tiếng Việt</span></small></td><td class="n">145</td><td class="n">6</td><td class="n">7</td></tr>
+        <tr><td><span class="ru">Каталог квартир</span><span class="vi">Danh mục căn hộ</span> <small><span class="ru">англ.</span><span class="vi">tiếng Anh</span></small></td><td class="n">128</td><td class="n">3</td><td class="n">10</td></tr>
+        <tr><td><span class="ru">Гайд «Цены на аренду квартир»</span><span class="vi">Cẩm nang «Giá thuê căn hộ»</span> <small><span class="ru">англ.</span><span class="vi">tiếng Anh</span></small></td><td class="n">126</td><td class="n">1</td><td class="n">7</td></tr>
+        <tr><td><span class="ru">Дом The Panoma</span><span class="vi">Tòa The Panoma</span> <small><span class="ru">англ.</span><span class="vi">tiếng Anh</span></small></td><td class="n">122</td><td class="n">4</td><td class="n">7</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="ch" id="chatgpt">
+  <div class="eyebrow"><span class="ru">Нейросети</span><span class="vi">Trí tuệ nhân tạo</span></div>
+  <h2 class="ru">ChatGPT советует нас людям</h2>
+  <h2 class="vi">ChatGPT giới thiệu chúng ta cho người dùng</h2>
+  <p class="ru">Всё больше людей спрашивают не Google, а ChatGPT: «где снять квартиру в Дананге надолго», «сколько стоит аренда в The Monarchy». ChatGPT ищет ответ в интернете, читает сайты и даёт ссылки на них.</p>
+  <p class="vi">Ngày càng nhiều người hỏi ChatGPT thay vì Google: «thuê căn hộ dài hạn ở Đà Nẵng ở đâu», «giá thuê ở The Monarchy bao nhiêu». ChatGPT tìm trên internet, đọc các website và đưa link nguồn.</p>
+  <p class="ru">Мы регулярно задаём ему 59 таких вопросов на английском, русском и вьетнамском. 4 ноября он дал ссылку на наш сайт в 27 ответах. Perplexity, похожий помощник, в 28.</p>
+  <p class="vi">Chúng ta thường xuyên hỏi ChatGPT 59 câu như vậy bằng tiếng Anh, tiếng Nga và tiếng Việt. Ngày 4/11, ChatGPT đưa link website của chúng ta trong 27 câu trả lời, Perplexity (một trợ lý AI tương tự) trong 28.</p>
+  <div class="figure">
+    <p class="cap"><span class="ru">Ответы со ссылкой на наш сайт, из 59 вопросов</span><span class="vi">Câu trả lời có link đến website, trên 59 câu hỏi</span></p>
+    <div class="meters">
+      <div class="meter"><span class="nm">ChatGPT</span><div class="track"><div class="fill" style="width:45.8%"></div></div><span class="v">27</span></div>
+      <div class="meter"><span class="nm">Perplexity</span><div class="track"><div class="fill" style="width:47.5%"></div></div><span class="v">28</span></div>
+      <div class="meter"><span class="nm">Gemini</span><div class="track"><div class="fill gold" style="width:8.5%"></div></div><span class="v">5</span></div>
+      <div class="meter"><span class="nm">Claude</span><div class="track"><div class="fill gold" style="width:0%"></div></div><span class="v">0</span></div>
+    </div>
+    <p class="note" style="margin:12px 0 4px"><span class="ru">Gemini от Google и Claude нас пока почти не находят: это следующая цель.</span><span class="vi">Gemini của Google và Claude hầu như chưa tìm thấy chúng ta: đây là mục tiêu tiếp theo.</span></p>
+  </div>
+  <div class="facts">
+    <div class="fact"><b>≈350</b><span><span class="ru">раз в неделю ChatGPT открывает наши страницы, когда отвечает людям</span><span class="vi">lần mỗi tuần ChatGPT mở các trang của chúng ta khi trả lời người dùng</span></span></div>
+    <div class="fact"><b>60–80</b><span><span class="ru">человек в неделю переходят к нам из ChatGPT</span><span class="vi">người mỗi tuần vào website từ ChatGPT</span></span></div>
+    <div class="fact"><b><span class="ru">9 из 15</span><span class="vi">9/15</span></b><span><span class="ru">заявок пришли через ChatGPT, и самая первая, 6 октября, тоже</span><span class="vi">yêu cầu đến qua ChatGPT, kể cả yêu cầu đầu tiên ngày 6/10</span></span></div>
+  </div>
+</section>
+
+<section class="ch" id="leads">
+  <div class="eyebrow"><span class="ru">Заявки</span><span class="vi">Yêu cầu</span></div>
+  <h2 class="ru">15 заявок за пять недель</h2>
+  <h2 class="vi">15 yêu cầu trong năm tuần</h2>
+  <p class="ru">Заявка: человек заполнил форму на сайте и оставил контакт. 12 ищут жильё, 3 собственника хотят сдать квартиру.</p>
+  <p class="vi">Yêu cầu: khách điền form trên website và để lại liên hệ. 12 người tìm nhà, 3 chủ nhà muốn cho thuê căn hộ.</p>
+  <div class="figure">
+    <p class="cap"><span class="ru">Заявки с сайта по неделям</span><span class="vi">Yêu cầu từ website theo tuần</span></p>
+    <div class="chart" id="chart-leads" role="img" aria-label="Leads per week: 3, 3, 1, 4, 4"></div>
+  </div>
+  <div class="figure">
+    <p class="cap"><span class="ru">Откуда пришли</span><span class="vi">Khách đến từ đâu</span></p>
+    <div class="stack" aria-hidden="true"><div class="s1" style="width:60%">9</div><div class="s2" style="width:26.7%">4</div><div class="s3" style="width:13.3%">2</div></div>
+    <ul class="legend">
+      <li><i class="s1"></i><span>ChatGPT <em>9</em></span></li>
+      <li><i class="s2"></i><span><span class="ru">Сами набрали адрес или перешли из мессенджера</span><span class="vi">Tự gõ địa chỉ hoặc bấm link trong tin nhắn</span> <em>4</em></span></li>
+      <li><i class="s3"></i><span>Google <em>2</em></span></li>
+    </ul>
+  </div>
+  <div class="callout">
+    <p class="ru">Когда мы планировали сайт, расчёт был осторожный: в первые месяцы заявок из поиска почти нет, к шестому месяцу около 3 в месяц, к двенадцатому около 9. <strong>В октябре пришло 10.</strong> А ChatGPT в том расчёте не было совсем.</p>
+    <p class="vi">Khi lên kế hoạch cho website, chúng ta tính khá thận trọng: mấy tháng đầu tìm kiếm gần như chưa mang lại yêu cầu, đến tháng thứ 6 khoảng 3 yêu cầu mỗi tháng, đến tháng thứ 12 khoảng 9. <strong>Thực tế tháng 10 đã có 10.</strong> Còn ChatGPT thì không hề có trong kế hoạch đó.</p>
+  </div>
+  <p class="note ru">Заявки из чатов Telegram и групп Facebook, которые находит наш скаут, сюда не входят. Последняя неделя ещё идёт.</p>
+  <p class="note vi">Không tính các yêu cầu từ nhóm Telegram và Facebook mà công cụ tìm khách của chúng ta tìm được. Tuần cuối cùng chưa kết thúc.</p>
+</section>
+
+<section class="ch" id="other">
+  <div class="eyebrow"><span class="ru">Другие поисковики</span><span class="vi">Công cụ tìm kiếm khác</span></div>
+  <h2 class="ru">Яндекс и Bing тоже нас видят</h2>
+  <h2 class="vi">Yandex và Bing cũng đã thấy chúng ta</h2>
+  <div class="pair">
+    <div class="card">
+      <h3><span class="ru">Яндекс</span><span class="vi">Yandex</span></h3>
+      <p class="big"><span class="ru">118 страниц</span><span class="vi">118 trang</span></p>
+      <p class="ru">Поиск, которым пользуется большинство русскоязычных. Наши страницы в первой тридцатке по 17 запросам, по «аренда квартиры дананг долгосрочно» мы на 6-м месте.</p>
+      <p class="vi">Công cụ tìm kiếm mà phần lớn người nói tiếng Nga dùng. Trang của chúng ta có trong top 30 với 17 từ khóa; với «аренда квартиры дананг долгосрочно» (thuê căn hộ dài hạn Đà Nẵng) chúng ta đứng thứ 6.</p>
+    </div>
+    <div class="card">
+      <h3>Bing</h3>
+      <p class="big"><span class="ru">4 → 107 страниц</span><span class="vi">4 → 107 trang</span></p>
+      <p class="ru">Поиск Microsoft. В середине октября в нём было 4 наших страницы, сейчас 107.</p>
+      <p class="vi">Công cụ tìm kiếm của Microsoft. Giữa tháng 10 mới có 4 trang của chúng ta, bây giờ là 107.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ch" id="next">
+  <div class="eyebrow"><span class="ru">Дальше</span><span class="vi">Tiếp theo</span></div>
+  <h2 class="ru">Что даст следующий рост</h2>
+  <h2 class="vi">Điều gì giúp tăng trưởng tiếp</h2>
+  <ol class="steps">
+    <li><span class="k">1</span><div>
+      <h3><span class="ru">Карточка в Google Картах и отзывы</span><span class="vi">Trang doanh nghiệp trên Google Maps và đánh giá</span></h3>
+      <p class="ru">Конкурентов ChatGPT показывает с телефоном, адресом и звёздами из Google Карт. Нашу карточку мы заполнили. Когда Google её подтвердит и появятся первые отзывы клиентов, так же будут показывать и нас.</p>
+      <p class="vi">ChatGPT hiển thị đối thủ kèm số điện thoại, địa chỉ và số sao từ Google Maps. Trang của chúng ta đã điền xong. Khi Google xác minh và có những đánh giá đầu tiên của khách, chúng ta cũng sẽ được hiển thị như vậy.</p>
+    </div></li>
+    <li><span class="k">2</span><div>
+      <h3><span class="ru">Ссылки с других сайтов</span><span class="vi">Link từ các website khác</span></h3>
+      <p class="ru">Google поднимает выше сайты, на которые ссылаются другие. У сайтов на первой странице по главным запросам вроде «аренда квартир в Дананге» таких ссылок от 170 до 2&nbsp;100 сайтов, у нас пока единицы. Поэтому по самым общим запросам мы ещё не наверху. Каждая статья о нас на чужом сайте поднимает все наши страницы.</p>
+      <p class="vi">Google xếp hạng cao hơn những website được nơi khác dẫn link. Các website ở trang đầu với từ khóa chính như «thuê căn hộ Đà Nẵng» được 170 đến 2.100 website dẫn link, chúng ta mới có vài cái. Vì vậy với những từ khóa chung nhất chúng ta chưa lên đầu. Mỗi bài viết về chúng ta trên website khác giúp tất cả các trang lên hạng.</p>
+    </div></li>
+    <li><span class="k">3</span><div>
+      <h3><span class="ru">Вьетнамский поиск</span><span class="vi">Tìm kiếm tiếng Việt</span></h3>
+      <p class="ru">Вьетнамские страницы уже приносят клики (дома Vũ Mộng Nguyên и Sunhome), но по общим запросам вроде «cho thuê căn hộ Đà Nẵng» мы пока не в первой тридцатке.</p>
+      <p class="vi">Các trang tiếng Việt đã có lượt nhấp (tòa Vũ Mộng Nguyên và Sunhome), nhưng với từ khóa chung như «cho thuê căn hộ Đà Nẵng» chúng ta chưa vào top 30.</p>
+    </div></li>
+    <li><span class="k">4</span><div>
+      <h3><span class="ru">Новые страницы каждую неделю</span><span class="vi">Trang mới mỗi tuần</span></h3>
+      <p class="ru">Сейчас на сайте 373 страницы на трёх языках. Новые гайды и квартиры добавляются каждую неделю, и каждая страница это ещё один вход из поиска и ChatGPT.</p>
+      <p class="vi">Hiện website có 373 trang bằng ba ngôn ngữ. Cẩm nang và căn hộ mới được thêm mỗi tuần, mỗi trang là thêm một lối vào từ tìm kiếm và ChatGPT.</p>
+    </div></li>
+  </ol>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="ru">Откуда цифры: Google Search Console и Bing Webmaster (на 4–5 ноября), Яндекс Вебмастер (3 ноября), Cloudflare (5 ноября), замер мест в поиске 2 ноября, проверка ответов ChatGPT, Perplexity, Gemini и Claude 4 ноября, журнал заявок и переходов сайта. Имена и контакты клиентов в отчёт не попадают.</p>
+    <p class="vi">Nguồn số liệu: Google Search Console và Bing Webmaster (4–5/11), Yandex Webmaster (3/11), Cloudflare (5/11), đo vị trí tìm kiếm ngày 2/11, kiểm tra câu trả lời của ChatGPT, Perplexity, Gemini và Claude ngày 4/11, nhật ký yêu cầu và lượt truy cập của website. Tên và liên hệ của khách không có trong báo cáo.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var CF=[3338,408,6254,3670,2559,2684,2491,1747,1291,3692,1810,3712,3428,1980,3408,4175,4929,3563,2672,2047,5322,2609,2699,2149,3183,2538,1640,2281,2306,2539,2490,2128,2515,2687,2303];
+  var CF_START=Date.UTC(2026,9,2);
+  var GW=[{ru:'8–14.10',vi:'8–14/10',v:226,c:13},{ru:'15–21.10',vi:'15–21/10',v:583,c:12},{ru:'22–28.10',vi:'22–28/10',v:743,c:22},{ru:'29.10–4.11',vi:'29/10–4/11',v:857,c:31}];
+  var LW=[{ru:'5–11.10',vi:'5–11/10',v:3},{ru:'12–18.10',vi:'12–18/10',v:3},{ru:'19–25.10',vi:'19–25/10',v:1},{ru:'26.10–1.11',vi:'26/10–1/11',v:4},{ru:'2–5.11',vi:'2–5/11',v:4,part:true}];
+  var MON={ru:['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек']};
+  var lang='vi';
+  function fmt(n){return new Intl.NumberFormat(lang==='vi'?'vi-VN':'ru-RU').format(n);}
+  function day(i){var d=new Date(CF_START+i*864e5);return lang==='vi'?(d.getUTCDate()+'/'+(d.getUTCMonth()+1)):(d.getUTCDate()+' '+MON.ru[d.getUTCMonth()]);}
+  function k(n){return lang==='vi'?(n/1000)+' nghìn':(n/1000)+' тыс.';}
+  function clicks(n){
+    if(lang==='vi')return n+' lượt nhấp';
+    var m10=n%10,m100=n%100,w='кликов';
+    if(m10===1&&m100!==11)w='клик';else if(m10>=2&&m10<=4&&(m100<12||m100>14))w='клика';
+    return n+' '+w;
+  }
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+
+  function drawCF(host){
+    var W=Math.max(300,host.clientWidth||640),H=W<520?230:270,pl=W<520?52:62,pr=16,pt=26,pb=30;
+    var cum=[],s=0;for(var i=0;i<CF.length;i++){s+=CF[i];cum.push(s);}
+    var n=cum.length,max=100000,iw=W-pl-pr,ih=H-pt-pb;
+    function x(i){return pl+i*iw/(n-1);} function y(v){return pt+(1-v/max)*ih;}
+    var g='';
+    [0,25000,50000,75000,100000].forEach(function(t){g+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+y(t)+'" y2="'+y(t)+'"/><text x="'+(pl-8)+'" y="'+(y(t)+4)+'" text-anchor="end">'+(t===0?'0':esc(k(t)))+'</text>';});
+    [0,13,30].forEach(function(i){g+='<text x="'+x(i)+'" y="'+(H-8)+'" text-anchor="'+(i===0?'start':'middle')+'">'+esc(day(i))+'</text>';});
+    var line='',area='M'+x(0)+','+y(0);
+    for(i=0;i<n;i++){line+=(i?'L':'M')+x(i).toFixed(1)+','+y(cum[i]).toFixed(1);area+='L'+x(i).toFixed(1)+','+y(cum[i]).toFixed(1);}
+    area+='L'+x(n-1)+','+y(0)+'Z';
+    var mi=2,end=n-1;
+    var svg='<svg viewBox="0 0 '+W+' '+H+'" width="100%" preserveAspectRatio="xMidYMid meet">'+
+      '<g class="ax">'+g+'</g><path class="area" d="'+area+'"/><path class="line" d="'+line+'"/>'+
+      '<circle class="dot gold" cx="'+x(mi)+'" cy="'+y(cum[mi])+'" r="5.5"/>'+
+      '<line x1="'+x(mi)+'" x2="'+x(mi)+'" y1="'+(y(cum[mi])-7)+'" y2="'+(y(cum[mi])-40)+'" stroke="var(--gold)" stroke-width="1.5"/>'+'<text class="ann gold" x="'+(x(mi)+6)+'" y="'+(y(cum[mi])-44)+'">'+esc(fmt(cum[mi])+' · '+day(mi+1))+'</text>'+
+      '<circle class="dot" cx="'+x(end)+'" cy="'+y(cum[end])+'" r="5.5"/>'+
+      '<text class="ann" x="'+(x(end)-10)+'" y="'+(y(cum[end])-12)+'" text-anchor="end">'+esc(fmt(cum[end])+' · '+day(end))+'</text>'+
+      '<g class="hov" style="display:none"><line class="hover-line" y1="'+pt+'" y2="'+(pt+ih)+'"/><circle class="dot" r="4.5"/><g class="tip"><rect rx="6" height="26"/><text y="17"></text></g></g>'+
+      '<rect x="'+pl+'" y="'+pt+'" width="'+iw+'" height="'+ih+'" fill="transparent" class="hit"/></svg>';
+    host.innerHTML=svg;
+    var sv=host.querySelector('svg'),hov=sv.querySelector('.hov'),hl=hov.querySelector('line'),hd=hov.querySelector('circle'),tr=hov.querySelector('rect'),tt=hov.querySelector('text');
+    function move(ev){
+      var r=sv.getBoundingClientRect(),px=(ev.clientX-r.left)*W/r.width;
+      var j=Math.max(0,Math.min(n-1,Math.round((px-pl)/(iw/(n-1)))));
+      var cx=x(j),cy=y(cum[j]);
+      hov.style.display='';hl.setAttribute('x1',cx);hl.setAttribute('x2',cx);hd.setAttribute('cx',cx);hd.setAttribute('cy',cy);
+      var label=day(j)+': '+fmt(cum[j]);tt.textContent=label;
+      var tw=label.length*7.2+18,tx=Math.min(Math.max(cx-tw/2,2),W-tw-2),ty=Math.max(cy-40,2);
+      tr.setAttribute('x',tx);tr.setAttribute('y',ty);tr.setAttribute('width',tw);tt.setAttribute('x',tx+9);tt.setAttribute('y',ty+17);
+    }
+    var hit=sv.querySelector('.hit');
+    hit.addEventListener('pointermove',move);hit.addEventListener('pointerdown',move);
+    hit.addEventListener('pointerleave',function(){hov.style.display='none';});
+  }
+
+  function drawBars(host,rows,sub){
+    var W=Math.max(300,host.clientWidth||640),narrow=W<520,H=sub?(narrow?250:270):(narrow?220:240),pl=6,pr=6,pt=28,pb=sub?52:32;
+    var n=rows.length,slot=(W-pl-pr)/n,bw=Math.min(78,slot*0.62),max=0;
+    rows.forEach(function(r){if(r.v>max)max=r.v;});max*=1.1;
+    var ih=H-pt-pb,fs=narrow?11:12.5,out='<line class="base" x1="'+pl+'" x2="'+(W-pr)+'" y1="'+(pt+ih)+'" y2="'+(pt+ih)+'" stroke="var(--line)"/>';
+    rows.forEach(function(r,i){
+      var cx=pl+slot*i+slot/2,h=Math.max(2,r.v/max*ih),y=pt+ih-h;
+      out+='<rect class="bar'+(r.part?' part':'')+'" x="'+(cx-bw/2)+'" y="'+y+'" width="'+bw+'" height="'+h+'" rx="5"/>';
+      out+='<text class="val" x="'+cx+'" y="'+(y-8)+'" text-anchor="middle">'+esc(fmt(r.v))+'</text>';
+      out+='<text class="lab" x="'+cx+'" y="'+(pt+ih+19)+'" text-anchor="middle" style="font-size:'+fs+'px">'+esc(r[lang])+'</text>';
+      if(sub)out+='<text class="lab" x="'+cx+'" y="'+(pt+ih+38)+'" text-anchor="middle" style="font-size:'+fs+'px;fill:var(--cobalt);font-weight:600">'+esc(clicks(r.c))+'</text>';
+      if(r.part)out+='<text class="lab" x="'+cx+'" y="'+(pt+ih+(sub?56:36))+'" text-anchor="middle" style="font-size:'+(fs-0.5)+'px">'+(lang==='vi'?'chưa hết tuần':'неделя идёт')+'</text>';
+    });
+    if(rows.some(function(r){return r.part;})&&!sub){H+=12;}
+    host.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" width="100%">'+out+'</svg>';
+  }
+
+  function drawAll(){
+    var a=document.getElementById('chart-cf'),b=document.getElementById('chart-google'),c=document.getElementById('chart-leads');
+    if(a)drawCF(a); if(b)drawBars(b,GW,true); if(c)drawBars(c,LW,false);
+  }
+  function setLang(l,push){
+    lang=(l==='vi')?'vi':'ru';
+    var root=document.documentElement;root.setAttribute('data-lang',lang);root.setAttribute('lang',lang);
+    ['ru','vi'].forEach(function(x){var bt=document.getElementById('btn-'+x);if(bt)bt.setAttribute('aria-pressed',x===lang?'true':'false');});
+    document.title=lang==='vi'?'Năm tuần đầu của Danang Homii':'Первые недели Danang Homii';
+    drawAll();
+  }
+  var start='vi';
+  document.querySelectorAll('.langs button').forEach(function(bt){bt.addEventListener('click',function(){setLang(bt.getAttribute('data-l'),true);});});
+  setLang(start,false);
+  var last=0;
+  if(window.ResizeObserver){new ResizeObserver(function(){var w=document.getElementById('chart-cf').clientWidth;if(Math.abs(w-last)>4){last=w;drawAll();}}).observe(document.getElementById('chart-cf'));}
+  else window.addEventListener('resize',drawAll);
+})();
+</script>
+</body>
+</html>
